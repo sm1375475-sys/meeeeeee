@@ -2,6 +2,9 @@
 
 A Python application that helps teachers **manage student records**, **enter and process grades**, **calculate academic results**, and **store and retrieve data** from a text file. It is built using *object-oriented programming* and includes unit tests, version control with Git, and deployment on a Raspberry Pi.
 
+> Module: **KH4001ENG – Engineering Programming and Applications**
+> Lecturer: **Dr. Nardine Bebawi**
+
 ---
 
 ## 📑 Table of Contents
@@ -73,7 +76,7 @@ Both types share the same basic data and behaviour through **inheritance** from 
 
 ```
 student-grade-management-system/
-├── student.py                # All classes, functions, demo code and unit tests
+├── main.py                # All classes, functions, demo code and unit tests
 ├── students.txt           # Data file created when the program saves records
 ├── test_students.txt      # Temporary file created by the file-reading test
 └── README.md              # Project documentation (this file)
@@ -110,7 +113,7 @@ student-grade-management-system/
 
 Sorts a list of students in **ascending order of average grade** using **Bubble Sort**:
 
-
+```python
 for i in range(n - 1):
     for j in range(n - 1 - i):
         if students[j].calculate_average() > students[j + 1].calculate_average():
